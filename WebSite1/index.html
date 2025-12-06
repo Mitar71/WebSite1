@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio programera - ime i prezime, veštine, projekti i kontakt forma.">
+    <title>Portfolio - Mitar Kujundzic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav role="navigation">
+            <ul>
+                <li><a href="#about-me">About me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Mitar Kujundzic</h1>
+
+        <!-- Hamburger icon -->
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <!-- About Me -->
+    <section id="about-me">
+        <h2>About me</h2>
+        <p>
+            I am a software developer with experience in building web applications and software solutions, focused on modern technologies and clean architectures.
+            I work extensively with C# and the .NET Framework/.NET Core to create reliable and scalable backend systems, while leveraging LINQ to ensure efficient data manipulation and maintainable code.
+            I have solid experience with MS SQL databases, including schema design, query optimization, and seamless integration with applications.
+            On the frontend side, I use HTML5, CSS3, and JavaScript (ES6+) to build responsive and accessible user interfaces, complemented by modern frameworks such as React and Blazor.
+            Additionally, I actively use Git and version control to maintain code quality and support collaborative teamwork.
+            My goal is to combine these technologies to deliver applications that are stable, fast, and easy to maintain, with a strong emphasis on readability and long-term sustainability of the codebase.
+        </p>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <article>
+            <h3>Projekat Uniqa</h3>
+            <figure>
+                <img src="images/project1.png" alt="Snimak ekrana projekta 1">
+                <figcaption>In this project, we introduced insurance sales, as well as implemented a financial accounting package.</figcaption>
+            </figure>
+        </article>
+        <article>
+            <h3>Projekat DallBogg</h3>
+            <figure>
+                <img src="images/project2.png" alt="Snimak ekrana projekta 2">
+                <figcaption>In this project, we introduced online insurance sales, as well as implemented a financial accounting package.</figcaption>
+            </figure>
+        </article>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React / Blazor</li>
+            <li>Node.js</li>
+            <li>Git & verzionisanje</li>
+            <li>C#</li>
+            <li>.NET Framework / .NET Core</li>
+            <li>MS SQL</li>
+            <li>LINQ</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+            <label for="name">First and last name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mitar Kujundzic. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
